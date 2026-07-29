@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Weekly Report"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Total Steps -->
+
+        <TextView
+            android:id="@+id/tvTotalSteps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Weekly Steps"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Total Calories -->
+
+        <TextView
+            android:id="@+id/tvTotalCalories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Calories Burned"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Average Steps -->
+
+        <TextView
+            android:id="@+id/tvAverageSteps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Average Steps"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Best Day -->
+
+        <TextView
+            android:id="@+id/tvBestDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Best Performance Day"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Total Duration -->
+
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Workout Duration"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Fitness Rating -->
+
+        <TextView
+            android:id="@+id/tvFitnessRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fitness Rating"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
